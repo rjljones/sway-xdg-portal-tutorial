@@ -64,6 +64,8 @@ DesktopName=Sway
 ```
 ### Hacking Systemd graphical-session.target
 
+Without this hack there will be xdg portal dependecy issues
+
 _Create folders_
 ```
 mkdir ~/.config/systemd/user/
